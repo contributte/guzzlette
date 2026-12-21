@@ -18,7 +18,7 @@ parameters:
 		- src
 
 	ignoreErrors:
-		- '#Call to an undefined method Nette\\Schema\\Elements\\Structure\|Nette\\Schema\\Elements\\Type::dynamic\(\)#'
+		- '#Call to an undefined method Nette\\Schema\\Elements\\(ArrayType\|Nette\\Schema\\Elements\\Structure|Structure\|Nette\\Schema\\Elements\\Type)::dynamic\(\)#'
 		# Guzzle 8 types the client config as an exact array shape, the builder collects arbitrary options.
 		# Not reported on Guzzle 7, where the config is a plain array.
 		-
